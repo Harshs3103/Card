@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+html,
+body {
+  background-color: #f7f7f7;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  /* align items to the left */
+  justify-content: flex-start;
+  /* place items at the top instead of centered */
+  align-items: flex-start;
+  /* allow the page to grow and add spacing from the top */
+  min-height: 100vh;
+  padding-top: 40px;
+  /* add left spacing so card isn't flush to the edge */
+  padding-left: 40px;
+}
+
+/* Parent container */
+.parent {
+  background: #ffffff;
+  width: 320px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  font-family: 'Poppins', sans-serif;
+
+  display: flexbox;
+  gap: 30px;
+
+}
+
+.parent:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* Layout for multiple cards */
+.cards-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  align-items: flex-start;
+  /* allow wrapping on smaller screens */
+  flex-wrap: wrap;
+}
+
+/* Top section */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.top p {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 14px;
+  color: #444;
+  cursor: pointer;
+}
+
+/* Center section */
+.center {
+  margin-top: 15px;
+}
+
+.center h3 {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.center h3 span {
+  color: gray;
+  font-weight: 400;
+  font-size: 13px;
+  margin-left: 5px;
+}
+
+.center h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 10px;
+}
+
+.center button {
+  background-color: #f2f2f2;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  color: #333;
+  margin-right: 10px;
+  cursor: default;
+}
+
+/* Bottom section */
+.bottom {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bottom h3 {
+  font-weight: 600;
+  color: #000;
+  margin: 0;
+}
+
+.bottom p {
+  color: gray;
+  font-size: 13px;
+  margin: 0;
+}
+
+.bottom button {
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.3s ease;
+}
+
+.bottom button:hover {
+  background: #333;
+}
